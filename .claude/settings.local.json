@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\" | Select-Object Name, @{Name=\"Type\";Expression={if\\($_.PSIsContainer\\){\"Folder\"}else{\"File\"}}} | Format-Table -AutoSize)",
+      "PowerShell(ls -R \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\")",
+      "PowerShell(head -100)",
+      "PowerShell(Test-Path \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\"; \\(Get-Item \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\"\\).GetFiles\\(\\).Count; \\(Get-Item \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\"\\).GetDirectories\\(\\).Count)",
+      "Bash(Select-String \"DB_|APP_\")",
+      "Bash(php artisan *)",
+      "Bash(php -r ' *)",
+      "Bash(curl -s \"https://bwt.cbp.dhs.gov/api/bwt\")",
+      "Bash(curl -si \"https://bwt.cbp.dhs.gov/api/bwt\")",
+      "Bash(php storage/app/check_smartborder.php)",
+      "Bash(php storage/app/check_smartborder2.php)",
+      "Bash(php storage/app/check_smartborder3.php)",
+      "Bash(php storage/app/check_cbp_new.php)",
+      "Bash(php storage/app/check_cbp_bwt2.php)",
+      "Bash(php storage/app/check_cbp_bwt3.php)",
+      "Bash(php storage/app/check_cbp_bwt4.php)",
+      "Bash(Get-ChildItem -Path \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\" -Directory)",
+      "Bash(Select-Object Name)",
+      "Bash(mv database/migrations/2026_05_18_100358_create_mensual_charts_table.php database/migrations/2026_05_18_100359_create_mensual_charts_table.php)",
+      "Bash(mv database/migrations/2026_05_18_100358_create_mensual_notes_table.php database/migrations/2026_05_18_100400_create_mensual_notes_table.php)",
+      "Bash(mv database/migrations/2026_05_18_100359_create_mensual_media_table.php database/migrations/2026_05_18_100401_create_mensual_media_table.php)",
+      "Bash(mv database/migrations/2026_05_18_100359_create_mensual_downloads_table.php database/migrations/2026_05_18_100402_create_mensual_downloads_table.php)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\\\\resources\\\\views\\\\portal\\\\mensual\")",
+      "PowerShell($log = Get-Content \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\\\\storage\\\\logs\\\\laravel.log\" -Raw; $entries = $log -split '\\\\[\\\\d{4}-\\\\d{2}-\\\\d{2}'; $entries | Select-Object -Last 3 | ForEach-Object { $_.Substring\\(0, [Math]::Min\\(600, $_.Length\\)\\) })",
+      "PowerShell($log = Get-Content \"C:\\\\xampp\\\\htdocs\\\\YoCiudadano 2026\\\\storage\\\\logs\\\\laravel.log\" -Raw; $log.Substring\\([Math]::Max\\(0,$log.Length - 3000\\)\\))",
+      "PowerShell(\\(Get-Content \"C:\\\\xampp\\\\php\\\\php.ini\"\\) -replace \"^post_max_size=40M\", \"post_max_size=150M\" -replace \"^upload_max_filesize=40M\", \"upload_max_filesize=150M\" | Set-Content \"C:\\\\xampp\\\\php\\\\php.ini\")",
+      "Bash(composer require *)",
+      "Bash(dir vendor\\\\google\\\\analytics-data\\\\src\\\\V1beta /b)",
+      "Bash(git init *)",
+      "Bash(git branch *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
